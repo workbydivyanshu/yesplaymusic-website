@@ -113,7 +113,7 @@
   "dlWinReq": "Windows 10/11 · 64 位",
   "dlWinInstaller": "安装包",
   "dlWinPortable": "便携版",
-  "dlMacReq": "macOS 11.0 Big Sur 或更高版本",
+  "dlMacReq": "macOS 12+ · Apple 芯片",
   "dlMacArm": "Apple 芯片版",
   "dlMacIntel": "Intel 芯片版",
   "dlLinuxReq": "AppImage · x86_64 · 通用便携包",

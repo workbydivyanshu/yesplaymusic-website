@@ -113,7 +113,7 @@
   "dlWinReq": "Windows 10/11 · 64-bit",
   "dlWinInstaller": "Installer",
   "dlWinPortable": "Portable",
-  "dlMacReq": "macOS 11.0 Big Sur+",
+  "dlMacReq": "macOS 12+ · Apple Silicon",
   "dlMacArm": "Apple silicon",
   "dlMacIntel": "Intel",
   "dlLinuxReq": "AppImage · x86_64 · universal",
