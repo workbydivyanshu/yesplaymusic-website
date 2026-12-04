@@ -108,6 +108,6 @@ Allow: /
 Disallow: /app
 Disallow: /api
 
-Host: {{CANONICAL_URL}}
-Sitemap: {{CANONICAL_URL}}/sitemap.xml
-Sitemap: {{CANONICAL_URL}}/sitemap-images.xml
+Host: https://yesplaymusic-website.vercel.app
+Sitemap: https://yesplaymusic-website.vercel.app/sitemap.xml
+Sitemap: https://yesplaymusic-website.vercel.app/sitemap-images.xml

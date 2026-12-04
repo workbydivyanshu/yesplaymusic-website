@@ -26,6 +26,9 @@ const targetFiles = [
   'locales/en.json',
   'locales/zh-CN.json',
   'js/i18n.js',
+  'robots.txt',
+  'sitemap.xml',
+  'sitemap-images.xml',
 ];
 
 let totalReplacements = 0;
@@ -54,6 +57,7 @@ for (const file of targetFiles) {
       ['DISPLAY_REPO_URL', 'github.com/workbydivyanshu/YesPlayMusic'],
       ['DISPLAY_REPO_URL', cfg.displayRepoUrl ? cfg.displayRepoUrl.toLowerCase() : null],
       ['CANONICAL_URL', cfg.canonicalUrl],
+      ['CANONICAL_URL', 'https://yesplaymusic.vercel.app'],
       ['PLATFORM_NAME', cfg.platformName],
     ].filter(([, val]) => Boolean(val));
 
