@@ -1,3 +1,4 @@
 {
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "rewrites": [{ "source": "/download", "destination": "/download.html" }]
 }
